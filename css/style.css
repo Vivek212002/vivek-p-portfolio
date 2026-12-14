@@ -23,7 +23,7 @@ h1 span{-webkit-text-stroke:2px var(--ink);color:transparent}
 .social{position:absolute;right:0;bottom:12%;display:grid;gap:10px;z-index:2}
 section{padding:96px 0}.soft{background:var(--soft)}
 .ghostword{font-size:clamp(52px,12vw,150px);font-weight:800;color:rgb(0, 0, 0);line-height:.7;text-transform:uppercase;text-align:center;overflow:hidden}
-h2{font-size:clamp(28px,4vw,42px);font-weight:500;text-transform:uppercase;margin-bottom:40px;position:relative}
+h2{font-size:clamp(28px,4vw,42px);font-weight:500;text-transform:uppercase;margin-bottom:50px;position:relative}
 .center{text-align:center}
 .filters{display:flex;gap:8px;margin-bottom:24px;flex-wrap:wrap}
 .filters button{background:none;border:0;border-radius:30px;padding:6px 16px;cursor:pointer}.filters button.on{background:var(--ink);color:#fff}
